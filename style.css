@@ -1,0 +1,55 @@
+.hero {
+  background-color: #37517e;
+}
+.navbar a {
+  color: white !important;
+}
+.dropdown-menu a {
+  color: black !important;
+}
+.annam {
+  animation: move 2s linear infinite alternate;
+}
+@keyframes move {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-10px);
+  }
+}
+:root {
+  --main-color: #37517e;
+}
+.text-blue {
+  color: var(--main-color) !important;
+}
+.grayline {
+  margin: auto;
+  position: relative;
+  width: 15%;
+  height: 1px;
+  background-color: gray;
+}
+.blue-line {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: auto;
+  width: 40%;
+  background-color: aqua;
+  height: 3px;
+}
+.alarm {
+  display: flex;
+  justify-content: space-between;
+  color: #37517e;
+  margin: 1rem 0 0 0;
+}
+.progressbar {
+  background-color: gray !important;
+}
+.progress-bar {
+  background-color: #274571 !important;
+}
